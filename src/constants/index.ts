@@ -1,0 +1,5 @@
+export { WELCOME_CONTENT } from './welcome'
+export { MOCK_SUGGESTIONS } from './mockSuggestions'
+export { SHORTCUTS } from './shortcuts'
+export { TOOLBAR_ITEMS } from './toolbar'
+export { THEME_ICONS } from './theme'
